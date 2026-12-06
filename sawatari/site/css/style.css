@@ -121,3 +121,22 @@ footer p{margin:0 0 .6em}
   .room-links{grid-template-columns:1fr 1fr}
 }
 h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
+
+/* 問い合わせフォーム（contact-form\install.py が追加） */
+.contact-form{max-width:560px;margin:0 auto;display:grid;gap:14px}
+.contact-form label{display:grid;gap:6px;font-size:.92rem;font-weight:600}
+.contact-form input[type=text],.contact-form input[type=email],.contact-form textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--white);width:100%;box-sizing:border-box}
+.contact-form textarea{min-height:140px;resize:vertical}
+.contact-form .agree{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+.contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact-form .btn{justify-self:center}
+.form-note{text-align:center;margin-top:1em}
+
+/* 言語の切り替え（sawatari\_research\langs.py が追加） */
+.langs{position:relative;font-size:.8rem}
+.langs summary{list-style:none;cursor:pointer;border:1px solid var(--green);border-radius:999px;padding:3px 12px;color:var(--green-d)}
+.langs summary::-webkit-details-marker{display:none}
+.langs summary::before{content:"\1F310  "}
+.langs div{position:absolute;right:0;top:calc(100% + 6px);background:var(--white);border:1px solid var(--line);border-radius:10px;padding:6px 0;min-width:130px;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.langs div a{display:block;padding:7px 14px;color:var(--ink)!important;white-space:nowrap}
+.langs div a[aria-current]{font-weight:700;color:var(--green-d)!important}

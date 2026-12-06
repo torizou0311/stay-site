@@ -8,12 +8,16 @@
 <meta name="description" content="Yokohama Gate Retreat. About a 15-minute walk from JR Yokohama Station, in a calm residential neighborhood on a hill. Free parking (reservation required).">
 <link rel="alternate" hreflang="en" href="https://stay.neconote.net/sawatari/en/">
 <link rel="alternate" hreflang="ja" href="https://stay.neconote.net/sawatari/">
+<link rel="alternate" hreflang="zh-Hans" href="https://stay.neconote.net/sawatari/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://stay.neconote.net/sawatari/zh-hant/">
+<link rel="alternate" hreflang="ko" href="https://stay.neconote.net/sawatari/ko/">
+<link rel="alternate" hreflang="x-default" href="https://stay.neconote.net/sawatari/">
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="index.html">Yokohama Gate Retreat<small>Yokohama</small></a>
-<nav class="nav" aria-label="menu"><a class="nav-link" href="#rooms">Rooms</a><a class="nav-link" href="#access">Access</a><a class="nav-link" href="#rules">House rules</a><a class="nav-link" href="#faq">FAQ</a><a class="lang" href="../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+<nav class="nav" aria-label="menu"><a class="nav-link" href="#rooms">Rooms</a><a class="nav-link" href="#access">Access</a><a class="nav-link" href="#rules">House rules</a><a class="nav-link" href="#faq">FAQ</a><details class="langs"><summary lang="en">English</summary><div><a href="../en/index.html" hreflang="en" lang="en" aria-current="true">English</a><a href="../index.html" hreflang="ja" lang="ja">日本語</a><a href="../zh-hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></div></details></nav>
 </div></header>
 <main>
 <div class="hero" style="min-height:320px">
@@ -188,12 +192,28 @@
 </div>
 
 </div></section>
+<!--contact-->
+<section id="contact" hidden><div class="wrap">
+<div class="sec-title"><h2>Contact us</h2></div>
+<p style="text-align:center">Questions before booking? Send us a message here. A copy will be emailed to you, and we usually reply by email within 24 hours.</p>
+<form class="contact-form" novalidate>
+<input type="hidden" name="site" value="sawatari"><input type="hidden" name="lang" value="en">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<label>Name<input type="text" name="name" required maxlength="100" autocomplete="name"></label>
+<label>Email address<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>Message<textarea name="message" required maxlength="4000"></textarea></label>
+<label class="agree"><input type="checkbox" required><span>I agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a></span></label>
+<button class="btn btn-primary" type="submit">Send</button>
+</form>
+<p class="form-note" role="status"></p>
+</div></section>
+<!--/contact-->
 </main>
 <footer><div class="wrap">
 <p><strong>Yokohama Gate Retreat</strong></p>
 <p>Location: Sawatari, Kanagawa-ku, Yokohama (the exact address is shared after booking)</p>
-<p>Minpaku Act notification no.: (Coming soon)</p>
 <p>&copy; Yokohama Gate Retreat</p>
 </div></footer>
+<script src="../js/contact.js"></script>
 </body>
 </html>

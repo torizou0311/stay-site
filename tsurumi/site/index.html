@@ -104,7 +104,7 @@
 <li>タオル・シーツ</li>
 <li>シャンプー・コンディショナー・ボディソープ</li>
 <li>アイマスク・耳栓</li>
-<li>コーヒー・紅茶</li>
+<li>コーヒー・紅茶（ドルチェ グストのコーヒーマシン・全室）</li>
 <li>シャワールーム（バスタブはありません）</li>
 <li>アイロン</li>
 <li>セルフチェックイン（電子錠）</li>
@@ -193,6 +193,22 @@
 </div>
 
 </div></section>
+<!--contact-->
+<section id="contact" hidden><div class="wrap">
+<div class="sec-title"><h2>お問い合わせ</h2></div>
+<p style="text-align:center">ご予約前のご質問などは、こちらからお送りください。送信すると、ご入力のメールアドレスに控えが届きます。通常24時間以内に、メールでお返事します。</p>
+<form class="contact-form" novalidate>
+<input type="hidden" name="site" value="tsurumi"><input type="hidden" name="lang" value="ja">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<label>お名前<input type="text" name="name" required maxlength="100" autocomplete="name"></label>
+<label>メールアドレス<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>お問い合わせ内容<textarea name="message" required maxlength="4000"></textarea></label>
+<label class="agree"><input type="checkbox" required><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span></label>
+<button class="btn btn-primary" type="submit">送信する</button>
+</form>
+<p class="form-note" role="status"></p>
+</div></section>
+<!--/contact-->
 </main>
 <footer><div class="wrap">
 <p><strong>YOKOHAMA Still Retreat</strong></p>
@@ -200,5 +216,6 @@
 <p>住宅宿泊事業法 届出番号 103: 第M140050695号 / 201: 第M140067292号 / 202: 第M140044411号</p>
 <p>&copy; YOKOHAMA Still Retreat</p>
 </div></footer>
+<script src="js/contact.js"></script>
 </body>
 </html>
