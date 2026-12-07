@@ -48,6 +48,11 @@ section.alt{background:var(--green-l)}
 .btn:disabled,.btn[disabled]{background:#cfd3cc;color:#6c716a;cursor:not-allowed;border:0}
 .book{text-align:center;margin:1.4em 0}
 .book .note{display:block;font-size:.8rem;color:var(--faint);margin-top:.5em}
+.book-form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:flex-end;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:16px;max-width:640px;margin:0 auto}
+.book-form label{display:flex;flex-direction:column;gap:3px;font-size:.8rem;color:var(--soft);text-align:left}
+.book-form input,.book-form select{font:inherit;font-size:1rem;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;min-width:110px}
+.book .book-cal{display:inline-block;margin-top:.8em;font-size:.85rem}
+@media (max-width:600px){.book-form label{flex:1 1 40%}.book-form label:first-of-type{flex-basis:100%}.book-form .btn{flex:1 1 100%}}
 
 /* cards */
 .cards{display:grid;gap:22px;grid-template-columns:1fr}
